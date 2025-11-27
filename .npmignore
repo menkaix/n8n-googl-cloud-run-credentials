@@ -1,0 +1,49 @@
+# Source files (we ship compiled JS in dist/)
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development files
+.git
+.github
+.vscode
+.idea
+.DS_Store
+*.log
+*.tgz
+
+# Documentation (keep README.md, LICENSE)
+QUICKSTART.md
+EXAMPLES.md
+VERSIONS.md
+PROJECT.md
+claude.md
+CLAUDE.md
+INSTALL_COMMUNITY_NODE.md
+
+# Test files
+*.test.js
+*.spec.js
+test/
+tests/
+coverage/
+
+# Build artifacts we don't need
+*.map
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# Scripts and tools
+install.sh
+scripts/
+
+# Credentials and secrets
+credentials/*.json
+credentials/*.key
+service-account*.json
+*.env
+*.pem
+
+# Node modules
+node_modules/

@@ -1,0 +1,69 @@
+{
+  "name": "n8n-credentials-google-identity-token",
+  "version": "1.0.0",
+  "description": "n8n community credential for Google Cloud Identity Token authentication - enables secure access to Cloud Run and Cloud Functions",
+  "license": "MIT",
+  "homepage": "https://github.com/menkaix/n8n-google-identity-token#readme",
+  "author": {
+    "name": "menkaix",
+    "email": ""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/menkaix/n8n-google-identity-token.git"
+  },
+  "bugs": {
+    "url": "https://github.com/menkaix/n8n-google-identity-token/issues"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && node scripts/post-build.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "format": "prettier --write \"credentials/**/*.ts\"",
+    "lint": "eslint credentials --ext .ts"
+  },
+  "files": [
+    "dist",
+    "credentials"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/GoogleCloudIdentityToken.credentials.js",
+      "dist/credentials/GoogleCloudIdentityToken.credentials.v2.js"
+    ]
+  },
+  "keywords": [
+    "n8n",
+    "n8n-community-node-package",
+    "n8n-credentials",
+    "google-cloud",
+    "identity-token",
+    "cloud-run",
+    "cloud-functions",
+    "authentication",
+    "gcp",
+    "google-cloud-platform"
+  ],
+  "dependencies": {
+    "axios": "^1.6.0",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.10",
+    "npm": ">=9.0"
+  }
+}
