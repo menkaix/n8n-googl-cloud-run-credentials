@@ -1,6 +1,6 @@
 # Guide de Publication sur npm
 
-Ce guide explique comment publier le package **n8n-credentials-google-identity-token** sur npm en tant que community node.
+Ce guide explique comment publier le package **n8n-nodes-google-identity-token** sur npm en tant que community node.
 
 ## 📋 Prérequis
 
@@ -101,7 +101,7 @@ npm link
 
 # Dans un autre projet n8n local
 cd /path/to/your/n8n
-npm link n8n-credentials-google-identity-token
+npm link n8n-nodes-google-identity-token
 
 # Tester que ça fonctionne
 n8n start
@@ -130,13 +130,13 @@ npm publish --tag alpha --access public
 ### 7. Vérifier la publication
 
 1. **Sur npmjs.com** :
-   - Allez sur https://www.npmjs.com/package/n8n-credentials-google-identity-token
+   - Allez sur https://www.npmjs.com/package/n8n-nodes-google-identity-token
    - Vérifiez que la version est correcte
    - Vérifiez que le README s'affiche correctement
 
 2. **Via CLI** :
    ```bash
-   npm view n8n-credentials-google-identity-token
+   npm view n8n-nodes-google-identity-token
    ```
 
 3. **Installation test** :
@@ -146,10 +146,10 @@ npm publish --tag alpha --access public
    cd /tmp/test-install
 
    # Installer le package
-   npm install n8n-credentials-google-identity-token
+   npm install n8n-nodes-google-identity-token
 
    # Vérifier l'installation
-   ls node_modules/n8n-credentials-google-identity-token/
+   ls node_modules/n8n-nodes-google-identity-token/
    ```
 
 ---
@@ -220,7 +220,7 @@ npm login
 
 ### Erreur "Package name already exists"
 
-Le nom `n8n-credentials-google-identity-token` doit être unique. Si quelqu'un l'a déjà pris :
+Le nom `n8n-nodes-google-identity-token` doit être unique. Si quelqu'un l'a déjà pris :
 - Choisissez un autre nom (ex: `n8n-credentials-gcp-identity-token`)
 - Demandez à npm de vous transférer le package si non utilisé
 
@@ -309,17 +309,17 @@ npm publish --access public
 
 ```bash
 # Dépublier une version spécifique (possible sous 72h)
-npm unpublish n8n-credentials-google-identity-token@1.0.0
+npm unpublish n8n-nodes-google-identity-token@1.0.0
 
 # Dépublier tout le package (déconseillé)
-npm unpublish n8n-credentials-google-identity-token --force
+npm unpublish n8n-nodes-google-identity-token --force
 ```
 
 ### Alternatives à la dépublication
 
 1. **Deprecate** : Marquer comme obsolète sans supprimer
    ```bash
-   npm deprecate n8n-credentials-google-identity-token@1.0.0 "This version has bugs, use 1.0.1 instead"
+   npm deprecate n8n-nodes-google-identity-token@1.0.0 "This version has bugs, use 1.0.1 instead"
    ```
 
 2. **Publier un patch** : Corriger les bugs et publier une nouvelle version
@@ -342,9 +342,9 @@ Une fois publié, votre package sera disponible pour toute la communauté n8n !
 Les utilisateurs pourront l'installer avec :
 
 ```bash
-npm install -g n8n-credentials-google-identity-token
+npm install -g n8n-nodes-google-identity-token
 ```
 
 Ou via l'interface n8n :
 
-**Settings → Community Nodes → Install → `n8n-credentials-google-identity-token`**
+**Settings → Community Nodes → Install → `n8n-nodes-google-identity-token`**

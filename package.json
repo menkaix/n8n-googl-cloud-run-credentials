@@ -1,12 +1,12 @@
 {
-  "name": "n8n-credentials-google-identity-token",
+  "name": "n8n-nodes-google-identity-token",
   "version": "1.0.0",
   "description": "n8n community credential for Google Cloud Identity Token authentication - enables secure access to Cloud Run and Cloud Functions",
   "license": "MIT",
   "homepage": "https://github.com/menkaix/n8n-google-identity-token#readme",
   "author": {
     "name": "menkaix",
-    "email": ""
+    "email": "mendrika@menkaix.com"
   },
   "repository": {
     "type": "git",

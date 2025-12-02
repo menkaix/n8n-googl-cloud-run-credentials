@@ -43,10 +43,10 @@ Install as a community node package:
 
 ```bash
 # For global n8n installation
-npm install -g n8n-credentials-google-identity-token
+npm install -g n8n-nodes-google-identity-token
 
 # For local n8n installation
-npm install n8n-credentials-google-identity-token
+npm install n8n-nodes-google-identity-token
 
 # Then restart n8n
 n8n start
@@ -63,7 +63,7 @@ services:
     ports:
       - "5678:5678"
     environment:
-      - N8N_COMMUNITY_PACKAGES=n8n-credentials-google-identity-token
+      - N8N_COMMUNITY_PACKAGES=n8n-nodes-google-identity-token
     volumes:
       - n8n_data:/home/node/.n8n
 ```
@@ -72,7 +72,7 @@ Or use environment variable:
 
 ```bash
 docker run -it --rm \
-  -e N8N_COMMUNITY_PACKAGES=n8n-credentials-google-identity-token \
+  -e N8N_COMMUNITY_PACKAGES=n8n-nodes-google-identity-token \
   -p 5678:5678 \
   n8nio/n8n
 ```
@@ -81,7 +81,7 @@ docker run -it --rm \
 
 1. Go to **Settings** → **Community Nodes**
 2. Click **Install**
-3. Enter: `n8n-credentials-google-identity-token`
+3. Enter: `n8n-nodes-google-identity-token`
 4. Click **Install**
 
 > 📚 **Detailed installation guide:** See [INSTALL_COMMUNITY_NODE.md](INSTALL_COMMUNITY_NODE.md) for complete instructions and troubleshooting.

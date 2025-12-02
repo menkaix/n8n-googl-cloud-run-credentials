@@ -45,7 +45,7 @@ Si n8n est installé globalement avec `npm install -g n8n` :
 
 ```bash
 # Installer le package
-npm install -g n8n-credentials-google-identity-token
+npm install -g n8n-nodes-google-identity-token
 
 # Redémarrer n8n
 n8n start
@@ -67,7 +67,7 @@ services:
     ports:
       - "5678:5678"
     environment:
-      - N8N_COMMUNITY_PACKAGES=n8n-credentials-google-identity-token
+      - N8N_COMMUNITY_PACKAGES=n8n-nodes-google-identity-token
     volumes:
       - n8n_data:/home/node/.n8n
     restart: unless-stopped
@@ -88,7 +88,7 @@ docker-compose up -d
 docker run -it --rm \
   --name n8n \
   -p 5678:5678 \
-  -e N8N_COMMUNITY_PACKAGES=n8n-credentials-google-identity-token \
+  -e N8N_COMMUNITY_PACKAGES=n8n-nodes-google-identity-token \
   -v ~/.n8n:/home/node/.n8n \
   n8nio/n8n
 ```
@@ -102,7 +102,7 @@ Si n8n est installé localement :
 cd /path/to/your/n8n-project
 
 # Installer le package
-npm install n8n-credentials-google-identity-token
+npm install n8n-nodes-google-identity-token
 
 # Redémarrer n8n
 npm run start
@@ -115,7 +115,7 @@ npm run start
 1. Ouvrez votre instance n8n
 2. Allez dans **Settings** → **Community Nodes**
 3. Cliquez sur **Install**
-4. Entrez le nom du package : `n8n-credentials-google-identity-token`
+4. Entrez le nom du package : `n8n-nodes-google-identity-token`
 5. Cliquez sur **Install**
 6. Attendez la fin de l'installation
 7. Le credential apparaîtra automatiquement dans la liste des credentials disponibles
@@ -155,7 +155,7 @@ npm link
 
 # Dans votre installation n8n
 cd /path/to/n8n
-npm link n8n-credentials-google-identity-token
+npm link n8n-nodes-google-identity-token
 ```
 
 ### 5. Redémarrer n8n
@@ -182,10 +182,10 @@ Si vous voyez le credential, l'installation est réussie ! ✅
 
 ```bash
 # Lister les packages installés
-npm list -g n8n-credentials-google-identity-token
+npm list -g n8n-nodes-google-identity-token
 
 # Ou avec Docker
-docker exec n8n npm list n8n-credentials-google-identity-token
+docker exec n8n npm list n8n-nodes-google-identity-token
 ```
 
 ### 3. Vérifier dans les logs
@@ -198,7 +198,7 @@ n8n start --log-level=debug
 
 Recherchez dans les logs :
 ```
-Loading community package: n8n-credentials-google-identity-token
+Loading community package: n8n-nodes-google-identity-token
 Credentials loaded: GoogleCloudIdentityToken
 ```
 
@@ -209,7 +209,7 @@ Credentials loaded: GoogleCloudIdentityToken
 ### Avec npm global
 
 ```bash
-npm uninstall -g n8n-credentials-google-identity-token
+npm uninstall -g n8n-nodes-google-identity-token
 ```
 
 ### Avec Docker
@@ -219,7 +219,7 @@ Supprimez la variable d'environnement `N8N_COMMUNITY_PACKAGES` de votre configur
 ### Via l'interface n8n
 
 1. Allez dans **Settings** → **Community Nodes**
-2. Trouvez `n8n-credentials-google-identity-token`
+2. Trouvez `n8n-nodes-google-identity-token`
 3. Cliquez sur **Uninstall**
 
 ---
@@ -255,7 +255,7 @@ Supprimez la variable d'environnement `N8N_COMMUNITY_PACKAGES` de votre configur
 
    Avec Docker :
    ```bash
-   docker exec n8n ls -la /usr/local/lib/node_modules/n8n-credentials-google-identity-token
+   docker exec n8n ls -la /usr/local/lib/node_modules/n8n-nodes-google-identity-token
    ```
 
 ### Erreur "Cannot find module"
@@ -266,9 +266,9 @@ Supprimez la variable d'environnement `N8N_COMMUNITY_PACKAGES` de votre configur
 
 ```bash
 # Réinstaller le package
-npm uninstall -g n8n-credentials-google-identity-token
+npm uninstall -g n8n-nodes-google-identity-token
 npm cache clean --force
-npm install -g n8n-credentials-google-identity-token
+npm install -g n8n-nodes-google-identity-token
 ```
 
 ### Erreur lors de la compilation
